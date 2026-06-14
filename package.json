@@ -1,0 +1,45 @@
+{
+  "name": "depthdrip",
+  "version": "0.1.0",
+  "description": "CLI to distribute donations along dependency trees using Stellar",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "depthdrip": "dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "prepare": "npm run build",
+    "test": "jest",
+    "lint": "echo 'Add linter'",
+    "start": "node ./dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DepthDrip/Depthdrip-Cli.git"
+  },
+  "keywords": ["stellar","soroban","cli","dependency","donation","depthdrip"],
+  "author": "DepthDrip",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "axios": "^1.5.0",
+    "chalk": "^5.0.0",
+    "cli-table3": "^0.6.0",
+    "commander": "^11.0.0",
+    "d3-hierarchy": "^3.0.0",
+    "ora": "^6.1.2",
+    "toml": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.0.0",
+    "typescript": "^5.5.0"
+  }
+}
